@@ -1,0 +1,14 @@
+{
+ "note": "Claude (an AI assistant) read typical complaints for the 120 machine-made groups on 23 Dec 2026 and recorded these changes. Not a human review.",
+ "hide": {"0": "mixed", "1": "mixed", "2": "recall paperwork", "6": "recall paperwork", "9": "recall paperwork", "10": "mixed", "12": "mixed", "13": "not about a fault", "14": "sale fraud, not a fault", "27": "mixed", "29": "mixed", "44": "mixed", "84": "mixed", "86": "mixed", "89": "mixed", "98": "mixed", "99": "mixed", "100": "mixed", "112": "mixed", "118": "mixed"},
+ "join": [[20, 21, 22, 23, 97], [4, 5], [30, 11], [93, 87, 88, 94], [103, 105], [109, 108, 110], [65, 66, 102], [33, 8], [47, 48], [45, 3], [75, 76]],
+ "rename": {
+  "4": "Power transfer unit fails", "15": "Smoke or fire under the hood", "16": "Exhaust fumes in the cabin", "17": "Fuel smell or fuel in the engine oil", "18": "Air conditioning fails",
+  "19": "Heater or defroster fails", "20": "Coolant leaks into the engine", "26": "Misfire linked to a coolant leak", "30": "Burns too much oil", "36": "Battery drains", "38": "Headlights too dim",
+  "40": "Driver-assist warnings appear", "41": "Dashboard lights come on at random", "42": "Radio static or volume faults", "43": "Touchscreen faults", "45": "Backup camera fails", "46": "Horn faults or chewed wiring",
+  "47": "Airbag warning light stays on", "49": "Tire pressure warnings", "53": "Dashboard melts, peels or glares", "54": "Windshield trim flies off", "55": "Windows or mirrors hard to see through", "58": "Water leaks into the cabin",
+  "60": "Doors do not latch or lock", "61": "Key or ignition problems", "65": "Transmission fails", "70": "Service shifter warning", "71": "Shifter will not register park", "75": "Slow to respond to the accelerator",
+  "77": "Shaking while driving", "82": "Sudden loss of power", "83": "Engine stalls while driving", "85": "Engine stalls, often after refueling", "90": "Steering sticks", "93": "Power steering fails",
+  "96": "Smoke or odor from the engine", "101": "No response from the accelerator", "103": "Brakes fail", "104": "Automatic braking for no reason", "109": "Airbags do not deploy in a crash", "111": "Unwanted acceleration when parking",
+  "113": "Car rolls away after parking", "115": "Rear axle or suspension failure"}
+}

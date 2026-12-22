@@ -34,10 +34,11 @@ def _files(kind):
 
 def complaints(until, drop_aware=True):
     rows = [(make, line, year, x["odiNumber"], x["dateComplaintFiled"], x["summary"] or "",
-             bool(x["crash"]), bool(x["fire"]), (x["numberOfInjuries"] or 0) + (x["numberOfDeaths"] or 0) > 0)
+             bool(x["crash"]), bool(x["fire"]), (x["numberOfInjuries"] or 0) + (x["numberOfDeaths"] or 0) > 0,
+             sorted({g for p, g in PARTS for n in x["components"].split(",") if n.startswith(p)}))
             for make, line, year, xs in _files("complaints") for x in xs]
     c = pd.DataFrame(rows, columns=["make", "line", "year", "odi", "filed", "text",
-                                    "crash", "fire", "hurt"])
+                                    "crash", "fire", "hurt", "parts"])
     c["filed"] = pd.to_datetime(c.filed, format="%m/%d/%Y")
     c = c[c.filed <= until].drop_duplicates(["line", "year", "odi"])
     if drop_aware:

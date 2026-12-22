@@ -1,0 +1,30 @@
+{
+ "parts": {
+  "tested": 53997,
+  "agree": 0.776,
+  "always_guess": "engine",
+  "baseline": 0.263
+ },
+ "summaries": {
+  "findings": 60,
+  "sentences_kept": 155,
+  "sentences_dropped": 25,
+  "reasons": {
+   "not close to its source": 20,
+   "number not in source": 5
+  }
+ },
+ "groups": {
+  "total": 102,
+  "hidden": 20,
+  "names_changed": 43,
+  "complaints_shown": 0.819
+ },
+ "human": null,
+ "notes": [
+  "Grouping: owners pick a car part when they file, and the grouping never sees that choice. The group's usual part matched the owner's choice 78% of the time on 53,997 complaints. Always guessing \"engine\" gets 26%.",
+  "Names: a small local AI model named 120 groups. Claude, a larger AI assistant, then read typical complaints, corrected or reworded 43 names, joined duplicates and hid 20 groups that mixed problems or were not about a fault. The groups shown cover 82% of complaints. The small model had called every group clear, so its own opinion was not used.",
+  "Summaries: a sentence is shown only if its sources exist, its numbers appear in them, and its meaning is close to theirs. 25 of 180 sentences failed and were removed. This catches invented numbers, not every mistake.",
+  "Human check: not done yet. The figures above are automatic checks only."
+ ]
+}

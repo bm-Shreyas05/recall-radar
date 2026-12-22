@@ -1,4 +1,6 @@
-data/
+/data/
 __pycache__/
 .venv/
 *.pyc
+.claude/
+labels/label.html

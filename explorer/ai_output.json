@@ -1,0 +1,1907 @@
+{
+ "names": {
+  "0": {
+   "clear": true,
+   "problem": "Engine stalls intermittently"
+  },
+  "1": {
+   "clear": true,
+   "problem": "Transmission failure"
+  },
+  "10": {
+   "clear": true,
+   "problem": "Engine failure"
+  },
+  "100": {
+   "clear": true,
+   "problem": "Transmission failure"
+  },
+  "101": {
+   "clear": true,
+   "problem": "Accelerator pedal failure"
+  },
+  "102": {
+   "clear": true,
+   "problem": "Transmission fails"
+  },
+  "103": {
+   "clear": true,
+   "problem": "Brake failure"
+  },
+  "104": {
+   "clear": true,
+   "problem": "Automatic Emergency Braking"
+  },
+  "105": {
+   "clear": true,
+   "problem": "Brake failure"
+  },
+  "106": {
+   "clear": true,
+   "problem": "Brake noise issue"
+  },
+  "107": {
+   "clear": true,
+   "problem": "ABS Module Failure"
+  },
+  "108": {
+   "clear": true,
+   "problem": "Airbags failed to deploy"
+  },
+  "109": {
+   "clear": true,
+   "problem": "Airbags fail to deploy"
+  },
+  "11": {
+   "clear": true,
+   "problem": "Excessive oil consumption"
+  },
+  "110": {
+   "clear": true,
+   "problem": "Airbags fail to deploy"
+  },
+  "111": {
+   "clear": true,
+   "problem": "Accelerator pedal sticks"
+  },
+  "112": {
+   "clear": true,
+   "problem": "Automatic Emergency Brake Failure"
+  },
+  "113": {
+   "clear": true,
+   "problem": "Automatic transmission failure"
+  },
+  "114": {
+   "clear": true,
+   "problem": "Engine failure"
+  },
+  "115": {
+   "clear": true,
+   "problem": "Rear differential failure"
+  },
+  "116": {
+   "clear": true,
+   "problem": "Rear control arm failure due to corrosion"
+  },
+  "117": {
+   "clear": true,
+   "problem": "Headrest deploys unexpectedly"
+  },
+  "118": {
+   "clear": true,
+   "problem": "Poor seat design"
+  },
+  "119": {
+   "clear": true,
+   "problem": "Seat belt issues"
+  },
+  "12": {
+   "clear": true,
+   "problem": "Transmission issues"
+  },
+  "13": {
+   "clear": true,
+   "problem": "No response"
+  },
+  "14": {
+   "clear": true,
+   "problem": "Odometer fraud"
+  },
+  "15": {
+   "clear": true,
+   "problem": "Engine overheating"
+  },
+  "16": {
+   "clear": true,
+   "problem": "Exhaust leak into cabin"
+  },
+  "17": {
+   "clear": true,
+   "problem": "Engine Oil Leak"
+  },
+  "18": {
+   "clear": true,
+   "problem": "Air Conditioning Failure"
+  },
+  "19": {
+   "clear": true,
+   "problem": "Heater/Defrost Issue"
+  },
+  "2": {
+   "clear": true,
+   "problem": "Recall parts not yet available"
+  },
+  "20": {
+   "clear": true,
+   "problem": "Engine coolant leak"
+  },
+  "21": {
+   "clear": true,
+   "problem": "Coolant leak"
+  },
+  "22": {
+   "clear": true,
+   "problem": "Coolant intrusion"
+  },
+  "23": {
+   "clear": true,
+   "problem": "Coolant intrusion into engine cylinder"
+  },
+  "24": {
+   "clear": true,
+   "problem": "Engine Head Gasket Failure"
+  },
+  "25": {
+   "clear": true,
+   "problem": "Cylinder misfire"
+  },
+  "26": {
+   "clear": true,
+   "problem": "Coolant leak into engine cylinder"
+  },
+  "27": {
+   "clear": true,
+   "problem": "Engine stalls or struggles to accelerate"
+  },
+  "28": {
+   "clear": true,
+   "problem": "Fuel injectors fail"
+  },
+  "29": {
+   "clear": true,
+   "problem": "Engine coolant leak"
+  },
+  "3": {
+   "clear": true,
+   "problem": "Rearview camera failure"
+  },
+  "30": {
+   "clear": true,
+   "problem": "Excessive oil consumption"
+  },
+  "31": {
+   "clear": true,
+   "problem": "Engine oil leak"
+  },
+  "32": {
+   "clear": true,
+   "problem": "Fuel gauge issue"
+  },
+  "33": {
+   "clear": true,
+   "problem": "Fuel pump failure"
+  },
+  "34": {
+   "clear": true,
+   "problem": "Starter intermittent failure"
+  },
+  "35": {
+   "clear": true,
+   "problem": "Battery failure"
+  },
+  "36": {
+   "clear": true,
+   "problem": "Battery Drain"
+  },
+  "37": {
+   "clear": true,
+   "problem": "Engine shuts off"
+  },
+  "38": {
+   "clear": true,
+   "problem": "Headlights are too dim"
+  },
+  "39": {
+   "clear": true,
+   "problem": "Brake light issues"
+  },
+  "4": {
+   "clear": true,
+   "problem": "PTU failure"
+  },
+  "40": {
+   "clear": true,
+   "problem": "Camera failure"
+  },
+  "41": {
+   "clear": true,
+   "problem": "Dashboard lights flicker"
+  },
+  "42": {
+   "clear": true,
+   "problem": "Radio static noise"
+  },
+  "43": {
+   "clear": true,
+   "problem": "Screen delamination"
+  },
+  "44": {
+   "clear": true,
+   "problem": "Electrical System Failure"
+  },
+  "45": {
+   "clear": true,
+   "problem": "Backup camera malfunctioning"
+  },
+  "46": {
+   "clear": true,
+   "problem": "horn failure"
+  },
+  "47": {
+   "clear": true,
+   "problem": "Airbag sensor issue"
+  },
+  "48": {
+   "clear": true,
+   "problem": "Airbag light stays on"
+  },
+  "49": {
+   "clear": true,
+   "problem": "TPMS issue"
+  },
+  "5": {
+   "clear": true,
+   "problem": "PTU failure"
+  },
+  "50": {
+   "clear": true,
+   "problem": "Tire failure"
+  },
+  "51": {
+   "clear": true,
+   "problem": "Lug nuts are swollen"
+  },
+  "52": {
+   "clear": true,
+   "problem": "Paint peeling"
+  },
+  "53": {
+   "clear": true,
+   "problem": "Dashboard Glue Failure"
+  },
+  "54": {
+   "clear": true,
+   "problem": "Windshield trim flew off"
+  },
+  "55": {
+   "clear": true,
+   "problem": "Distorted glass"
+  },
+  "56": {
+   "clear": true,
+   "problem": "Windshield cracks appear without impact"
+  },
+  "57": {
+   "clear": true,
+   "problem": "Sunroof glass explodes"
+  },
+  "58": {
+   "clear": true,
+   "problem": "Water intrusion through roof leaks"
+  },
+  "59": {
+   "clear": true,
+   "problem": "Windshield wiper failure"
+  },
+  "6": {
+   "clear": true,
+   "problem": "Engine oil leak"
+  },
+  "60": {
+   "clear": true,
+   "problem": "Door latch failure"
+  },
+  "61": {
+   "clear": true,
+   "problem": "Key gets stuck in ignition"
+  },
+  "62": {
+   "clear": true,
+   "problem": "Hood latch failure"
+  },
+  "63": {
+   "clear": true,
+   "problem": "Transmission problems"
+  },
+  "64": {
+   "clear": true,
+   "problem": "Shifter bushing failure"
+  },
+  "65": {
+   "clear": true,
+   "problem": "Transmission failure"
+  },
+  "66": {
+   "clear": true,
+   "problem": "Transmission failure"
+  },
+  "67": {
+   "clear": true,
+   "problem": "Transmission jerking"
+  },
+  "68": {
+   "clear": true,
+   "problem": "Gear shift malfunction"
+  },
+  "69": {
+   "clear": true,
+   "problem": "Cvt transmission failure"
+  },
+  "7": {
+   "clear": true,
+   "problem": "Engine oil consumption"
+  },
+  "70": {
+   "clear": true,
+   "problem": "Service Shifter Issue"
+  },
+  "71": {
+   "clear": true,
+   "problem": "Shifter malfunctions"
+  },
+  "72": {
+   "clear": true,
+   "problem": "Grinding noise"
+  },
+  "73": {
+   "clear": true,
+   "problem": "Engine bearing failure"
+  },
+  "74": {
+   "clear": true,
+   "problem": "Engine knock noise"
+  },
+  "75": {
+   "clear": true,
+   "problem": "Acceleration delay"
+  },
+  "76": {
+   "clear": true,
+   "problem": "Delayed acceleration"
+  },
+  "77": {
+   "clear": true,
+   "problem": "Vibration during acceleration"
+  },
+  "78": {
+   "clear": true,
+   "problem": "Idle vibration"
+  },
+  "79": {
+   "clear": true,
+   "problem": "Transmission Shudder"
+  },
+  "8": {
+   "clear": true,
+   "problem": "Fuel pump failure"
+  },
+  "80": {
+   "clear": true,
+   "problem": "Transmission jerks"
+  },
+  "81": {
+   "clear": true,
+   "problem": "Engine Power Reduction"
+  },
+  "82": {
+   "clear": true,
+   "problem": "Loss of Throttle Response"
+  },
+  "83": {
+   "clear": true,
+   "problem": "Faulty Fuel Pump"
+  },
+  "84": {
+   "clear": true,
+   "problem": "Engine fails to restart"
+  },
+  "85": {
+   "clear": true,
+   "problem": "Fuel Pump Failure"
+  },
+  "86": {
+   "clear": true,
+   "problem": "Fuel Issues"
+  },
+  "87": {
+   "clear": true,
+   "problem": "Power steering failure"
+  },
+  "88": {
+   "clear": true,
+   "problem": "Power steering failure"
+  },
+  "89": {
+   "clear": true,
+   "problem": "Loose steering wheel"
+  },
+  "9": {
+   "clear": true,
+   "problem": "Takata airbag recall issue"
+  },
+  "90": {
+   "clear": true,
+   "problem": "Sticky steering"
+  },
+  "91": {
+   "clear": true,
+   "problem": "Steering wheel lockup"
+  },
+  "92": {
+   "clear": true,
+   "problem": "Loose steering column"
+  },
+  "93": {
+   "clear": true,
+   "problem": "Power steering failure"
+  },
+  "94": {
+   "clear": true,
+   "problem": "Power steering failure"
+  },
+  "95": {
+   "clear": true,
+   "problem": "steering rack failure"
+  },
+  "96": {
+   "clear": true,
+   "problem": "Exhaust leak"
+  },
+  "97": {
+   "clear": true,
+   "problem": "Coolant intrusion"
+  },
+  "98": {
+   "clear": true,
+   "problem": "Coolant intrusion"
+  },
+  "99": {
+   "clear": true,
+   "problem": "Check Engine Light"
+  }
+ },
+ "summaries": {
+  "chevrolet equinox|30": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11006606,
+      11175949,
+      11408107
+     ],
+     "text": "The car uses excessive oil, with two or more quarts between oil changes on the four cylinder engine."
+    },
+    {
+     "odi": [
+      11082350
+     ],
+     "text": "The engine oil light does not come on to notify the owner of low oil issues."
+    },
+    {
+     "odi": [
+      11165255
+     ],
+     "text": "Dealerships have been advised that there has been a problem with reported excessive oil consumption issues."
+    }
+   ]
+  },
+  "chevrolet equinox|31": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11567211,
+      11640070,
+      11636142
+     ],
+     "text": "The rear main seal fails, causing oil leaks."
+    },
+    {
+     "odi": [
+      11640070
+     ],
+     "text": "Oil leaks occur during cold weather months, typically in February and January."
+    },
+    {
+     "odi": [
+      11475724,
+      11414094
+     ],
+     "text": "Dealerships have been unable to find the source of the leak despite multiple instances of oil dripping for two months."
+    }
+   ]
+  },
+  "chevrolet equinox|59": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11438213,
+      11341359,
+      11131746
+     ],
+     "text": "The windshield wipers suddenly stop working during a rainstorm while driving."
+    },
+    {
+     "odi": [
+      11398332
+     ],
+     "text": "The wipers violently jerk out of position when they stop working."
+    }
+   ]
+  },
+  "chevrolet malibu|71": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11440507,
+      11232745
+     ],
+     "text": "The car won't shift into park or turn off due to a malfunctioning shifter."
+    },
+    {
+     "odi": [
+      11150786,
+      11351180,
+      11361450
+     ],
+     "text": "When shifting into park, the shifter does not fully engage, causing issues with parking and turning off the vehicle."
+    },
+    {
+     "odi": [
+      11110752,
+      11484806
+     ],
+     "text": "The car requires multiple attempts to register that it is in park after shifting into gear."
+    }
+   ]
+  },
+  "chevrolet malibu|81": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11414625,
+      11646141,
+      11446549
+     ],
+     "text": "The car slows down or loses power while driving at high speeds (65-70 mph) on highways."
+    },
+    {
+     "odi": [
+      11414625,
+      11646141,
+      11446549
+     ],
+     "text": "The 'engine power reduced' message appears on the dashboard screen when this happens."
+    },
+    {
+     "odi": [
+      11491619
+     ],
+     "text": "In some cases, the car's speed is limited to a lower speed (e.g. 35-45 mph) before coming to a complete stop."
+    }
+   ]
+  },
+  "ford escape|20": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11485435,
+      11727097,
+      11661703
+     ],
+     "text": "Coolant leaks into engine, requiring new engine replacement."
+    },
+    {
+     "odi": [
+      11545547
+     ],
+     "text": "Rough idling and coolant leak detected during operation."
+    },
+    {
+     "odi": [
+      11688565,
+      11640277
+     ],
+     "text": "Engine needs to be replaced due to coolant leak."
+    }
+   ]
+  },
+  "ford escape|45": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11761637,
+      11769261
+     ],
+     "text": "The rear-view camera image intermittently fluctuates with the message 'camera not available' displayed."
+    },
+    {
+     "odi": [
+      11778319,
+      11754421,
+      11769833
+     ],
+     "text": "The rear-view camera image is intermittently inoperative or displays a blank/distorted screen."
+    },
+    {
+     "odi": [
+      11748041
+     ],
+     "text": "The rear-view camera displays an upside-down image occasionally."
+    }
+   ]
+  },
+  "ford escape|51": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11536180,
+      11443755,
+      11441619
+     ],
+     "text": "The lug nuts swell and cannot be removed with standard tools."
+    },
+    {
+     "odi": [
+      11536180,
+      11443755,
+      11485977
+     ],
+     "text": "The owners had to purchase new lug nuts, which cost several hundred dollars, to complete the tire rotation or other maintenance tasks."
+    },
+    {
+     "odi": [
+      11447825,
+      11517887
+     ],
+     "text": "In some cases, the owners were unable to change a flat tire on the highway because they could not remove the swollen lug nuts with standard tools."
+    }
+   ]
+  },
+  "ford explorer|16": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      10954951,
+      11013613,
+      11014115
+     ],
+     "text": "Exhaust fumes enter the cabin during acceleration."
+    },
+    {
+     "odi": [
+      11031501
+     ],
+     "text": "The smell is more prominent when the vehicle is sitting stationary with engine running."
+    },
+    {
+     "odi": [
+      10954951
+     ],
+     "text": "Replacing the exhaust system did not help and actually made the issue worse."
+    }
+   ]
+  },
+  "ford explorer|45": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11768007,
+      11774614,
+      11770143
+     ],
+     "text": "The rear-view camera displays a blank screen or message 'rear-view camera unavailable' with the message displayed upside down."
+    },
+    {
+     "odi": [
+      11774614,
+      11783206,
+      11668973
+     ],
+     "text": "When in reverse, the rear-view camera intermittently displays a blank or distorted image."
+    },
+    {
+     "odi": [
+      11782399
+     ],
+     "text": "The dealer was contacted and made aware of the failure, but no repair was done due to part unavailability."
+    }
+   ]
+  },
+  "ford explorer|54": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      10915996,
+      11567701,
+      11415914
+     ],
+     "text": "The passenger side windshield trim pillar flew off while driving on expressway."
+    },
+    {
+     "odi": [
+      11567701
+     ],
+     "text": "The piece of trim along the passenger side windshield flew off while driving on interstate."
+    },
+    {
+     "odi": [
+      11415914
+     ],
+     "text": "Windshield trim piece came off while traveling on freeway."
+    }
+   ]
+  },
+  "ford explorer|93": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11061471,
+      11271620,
+      10945606
+     ],
+     "text": "The power steering system fails while driving, often without warning."
+    },
+    {
+     "odi": [
+      11271620
+     ],
+     "text": "The failure occurs at various times, such as when pulling into a driveway or turning corners."
+    },
+    {
+     "odi": [
+      11061471,
+      10945606,
+      10508256
+     ],
+     "text": "When the power steering fails, it can be difficult to steer the vehicle, and in some cases, the driver may nearly crash into other vehicles."
+    }
+   ]
+  },
+  "ford focus|63": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11637138
+     ],
+     "text": "The car shutsters, jerks, loses power and accelerations, shakes."
+    },
+    {
+     "odi": [
+      11637138
+     ],
+     "text": "The transmission says it is hot to stop."
+    }
+   ]
+  },
+  "ford focus|65": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11699855
+     ],
+     "text": "The vehicle fails to shift into gear properly while driving at an undisclosed speed."
+    },
+    {
+     "odi": [
+      11122695
+     ],
+     "text": "The transmission downshifts from 6th gear to 3rd then to 1st, followed by free spinning in neutral, causing extreme deceleration during rush hour traffic."
+    },
+    {
+     "odi": [
+      10849645
+     ],
+     "text": "The vehicle feels as if it were jumping in and out of gear while driving at a slow speed."
+    }
+   ]
+  },
+  "ford focus|67": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11572977,
+      11234343
+     ],
+     "text": "The transmission exhibits problems with shifting, including shaking, slipping, grinding, and stuttering between gears."
+    },
+    {
+     "odi": [
+      11510898
+     ],
+     "text": "The transmission shifts too hard, making acceleration jerky and unresponsive."
+    },
+    {
+     "odi": [
+      11234343
+     ],
+     "text": "The transmission has a persistent issue with stuttering between first and second gear for the entire time the owner has had the car."
+    }
+   ]
+  },
+  "ford focus|79": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11363046,
+      11339543,
+      11161902
+     ],
+     "text": "The transmission shudders when accelerating from a stopped position."
+    },
+    {
+     "odi": [
+      11363046
+     ],
+     "text": "The dealership claims 'some shuddering is to be expected & cannot be repaired', but owners disagree."
+    },
+    {
+     "odi": [
+      11339543
+     ],
+     "text": "The transmission also shudders when accelerating and turning simultaneously."
+    }
+   ]
+  },
+  "ford fusion|20": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11365125,
+      11498308
+     ],
+     "text": "Coolant leaks into cylinders"
+    },
+    {
+     "odi": [
+      11498308,
+      11481935,
+      11685467
+     ],
+     "text": "Engine light comes on due to coolant leak"
+    },
+    {
+     "odi": [
+      11384268,
+      11685467
+     ],
+     "text": "Dealer claims engine must be replaced due to coolant system issues"
+    }
+   ]
+  },
+  "ford fusion|45": {
+   "dropped": [
+    "number not in source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11735122,
+      11597740,
+      11765948
+     ],
+     "text": "The rearview camera becomes inoperable intermittently while reversing."
+    },
+    {
+     "odi": [
+      11763469
+     ],
+     "text": "The dealer was contacted by phone and informed that the parts were unavailable for repair."
+    }
+   ]
+  },
+  "ford fusion|51": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      10991160,
+      11423133
+     ],
+     "text": "The lug nuts become swollen, making them difficult to remove with a standard wrench."
+    },
+    {
+     "odi": [
+      10991160
+     ],
+     "text": "The swelling occurs after 32,000 miles on the lug nuts."
+    },
+    {
+     "odi": [
+      11559387,
+      11403148,
+      11384366
+     ],
+     "text": "The dealer advises replacing the lug nuts due to the design flaw."
+    }
+   ]
+  },
+  "ford fusion|64": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11479863,
+      11153381,
+      11503687
+     ],
+     "text": "The shifter cable bushing malfunctions, causing issues with shifting gears."
+    },
+    {
+     "odi": [
+      11752546,
+      11477979
+     ],
+     "text": "The issue occurs when trying to shift from drive to park or when reversing into a parking spot."
+    },
+    {
+     "odi": [
+      11479863
+     ],
+     "text": "Dealers claim the issue is related to a recall, but owners have found no such recall for their specific vehicle."
+    }
+   ]
+  },
+  "ford fusion|93": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11737842,
+      11489792,
+      11584479
+     ],
+     "text": "The power steering system fails to function, making the steering wheel difficult or impossible to turn."
+    },
+    {
+     "odi": [
+      11670629
+     ],
+     "text": "The failure occurs without warning, and in some cases, the vehicle can be coasted to a safe location."
+    },
+    {
+     "odi": [
+      11489792
+     ],
+     "text": "The dealer is contacted for repair, but refuses to acknowledge the problem or provide a recall, suggesting that it's a 'customer satisfaction' issue."
+    }
+   ]
+  },
+  "honda accord|107": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11341004,
+      11662249
+     ],
+     "text": "The ABS module malfunctions, causing dashboard lights to turn on and sudden brake failure."
+    },
+    {
+     "odi": [
+      11689831
+     ],
+     "text": "The ABS system fails intermittently, with warning lights appearing when the system is not working."
+    },
+    {
+     "odi": [
+      11615695
+     ],
+     "text": "A dealership diagnosed a faulty soldering issue inside the ABS module as the cause of the failure."
+    }
+   ]
+  },
+  "honda accord|24": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11705370,
+      11706860,
+      11732131
+     ],
+     "text": "The head gasket fails, causing overheating and coolant loss."
+    },
+    {
+     "odi": [
+      11705370,
+      11706860,
+      11630262
+     ],
+     "text": "The dealer diagnoses a blown head gasket and performs repairs."
+    }
+   ]
+  },
+  "honda accord|34": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11122666,
+      11403461,
+      11219144
+     ],
+     "text": "The car's starter fails to function, causing it not to start."
+    },
+    {
+     "odi": [
+      11122666
+     ],
+     "text": "The problem occurs when pressing the start button, with some owners experiencing a clicking sound before starting."
+    }
+   ]
+  },
+  "honda civic|18": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11290209,
+      11551109
+     ],
+     "text": "The air conditioning system fails to blow cold air."
+    },
+    {
+     "odi": [
+      11538978
+     ],
+     "text": "The air conditioning system needs to be recharged with freon and dye after a leak is detected."
+    },
+    {
+     "odi": [
+      11324522,
+      11551109,
+      11330165
+     ],
+     "text": "The dealer charges for repairs, including replacing the compressor and condenser."
+    }
+   ]
+  },
+  "honda civic|90": {
+   "dropped": [
+    "number not in source",
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11594645,
+      11631941,
+      11527808
+     ],
+     "text": "The steering wheel becomes sticky intermittently, requiring additional force to change direction."
+    }
+   ]
+  },
+  "honda cr-v|104": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11460801,
+      11489949,
+      11485049
+     ],
+     "text": "The automatic braking system engages heavily to an almost immediate stop with no cars, pedestrians, or anything in front of the owner."
+    },
+    {
+     "odi": [
+      11489949,
+      11514115,
+      11210849
+     ],
+     "text": "The automatic emergency braking engages for no reason while driving at low speeds on city roads."
+    },
+    {
+     "odi": [
+      11657655
+     ],
+     "text": "The collision avoidance braking system activates without being triggered by an actual hazard while driving on straight roads."
+    }
+   ]
+  },
+  "honda cr-v|17": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11141017,
+      11154294,
+      11222787
+     ],
+     "text": "The smell of gasoline occurs when entering the vehicle after parking."
+    },
+    {
+     "odi": [
+      11145275,
+      11130174
+     ],
+     "text": "The smell of gasoline is reported to occur during short drives or idling periods."
+    }
+   ]
+  },
+  "honda cr-v|40": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11654823,
+      11441501,
+      11590665
+     ],
+     "text": "The warning lights come on when the vehicle is started."
+    },
+    {
+     "odi": [
+      11654823
+     ],
+     "text": "The collision warning system stops working and lane change warning stops working."
+    },
+    {
+     "odi": [
+      11441501
+     ],
+     "text": "The warnings flash for a quarter of a second before disappearing after engine power off/on."
+    }
+   ]
+  },
+  "honda cr-v|78": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11112913,
+      10823191,
+      10758524
+     ],
+     "text": "The car vibrates while in motion between 10 mph -30 mph."
+    },
+    {
+     "odi": [
+      11112913
+     ],
+     "text": "The vibration is similar to driving over rumble strips on highways."
+    },
+    {
+     "odi": [
+      10758524
+     ],
+     "text": "The dealer said the vibration is a 'characteristic of the vehicle' and did not fix it."
+    }
+   ]
+  },
+  "honda odyssey|40": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11762747,
+      11692248,
+      11753396
+     ],
+     "text": "The vehicle displays multiple warning messages on the dashboard, including adaptive cruise control, lane keeping assist, collision mitigation system, road departure mitigation system, and auto high beam system errors."
+    },
+    {
+     "odi": [
+      11771387,
+      11604811
+     ],
+     "text": "The issue occurs when the engine is started, with some owners reporting that multiple warning lights appear immediately, while others report that they appear after a short period of driving."
+    }
+   ]
+  },
+  "honda odyssey|60": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11487567
+     ],
+     "text": "The rear passenger door latch continues to open randomly while parked."
+    },
+    {
+     "odi": [
+      11569093
+     ],
+     "text": "The driver's side rear sliding door ceased functioning abruptly in June."
+    },
+    {
+     "odi": [
+      11204760
+     ],
+     "text": "The power door mechanism has failed, causing both rear doors to become stuck and inoperable."
+    }
+   ]
+  },
+  "hyundai elantra|73": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11207622,
+      10981005,
+      11209309
+     ],
+     "text": "The engine develops a ticking or knocking noise."
+    },
+    {
+     "odi": [
+      11204949,
+      11190151,
+      11066538
+     ],
+     "text": "The dealer diagnoses metal shavings in the engine and piston knocking as the cause of the problem."
+    },
+    {
+     "odi": [
+      11066538
+     ],
+     "text": "The owner takes the vehicle to the dealership for an oil change, which reveals metal shavings in the oil."
+    }
+   ]
+  },
+  "hyundai sonata|114": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11729172,
+      11531800
+     ],
+     "text": "Engine seized or stopped working"
+    },
+    {
+     "odi": [
+      10901909
+     ],
+     "text": "Loss of power while driving"
+    },
+    {
+     "odi": [
+      11195706
+     ],
+     "text": "Engine shut off without warning"
+    }
+   ]
+  },
+  "hyundai sonata|30": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11535262,
+      11468340
+     ],
+     "text": "The car is experiencing high oil consumption."
+    },
+    {
+     "odi": [
+      11535262,
+      11468340
+     ],
+     "text": "The engine is consuming oil at an abnormal rate, causing the oil level to drop quickly."
+    },
+    {
+     "odi": [
+      11620755
+     ],
+     "text": "The dealership performed an oil consumption test after receiving a complaint from the owner."
+    }
+   ]
+  },
+  "hyundai sonata|39": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11312057,
+      11388638,
+      11464583
+     ],
+     "text": "The brake lights burn out quickly."
+    },
+    {
+     "odi": [
+      11464583
+     ],
+     "text": "When attempting to replace them, they are melted into the wiring harness."
+    }
+   ]
+  },
+  "hyundai sonata|74": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      10788200,
+      11286649,
+      11602465
+     ],
+     "text": "The knocking noise occurs while operating the vehicle."
+    },
+    {
+     "odi": [
+      11286649,
+      11391130
+     ],
+     "text": "The knocking sound is often accompanied by a loss of power and increased RPMs."
+    },
+    {
+     "odi": [
+      10788200,
+      11475719
+     ],
+     "text": "Dealerships diagnose engine failure as the cause of the problem."
+    }
+   ]
+  },
+  "hyundai sonata|92": {
+   "dropped": [
+    "number not in source"
+   ],
+   "points": [
+    {
+     "odi": [
+      10779924,
+      11376141,
+      11252487
+     ],
+     "text": "The steering wheel makes a clicking noise when turning or hitting bumps."
+    },
+    {
+     "odi": [
+      11131679
+     ],
+     "text": "The clicking noise occurs even when the car is standing still or moving."
+    }
+   ]
+  },
+  "jeep cherokee|4": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11693490,
+      11705407,
+      11451538
+     ],
+     "text": "The power transfer unit (PTU) fails, causing issues with 4WD functionality."
+    },
+    {
+     "odi": [
+      11557666,
+      11714781,
+      11669604
+     ],
+     "text": "The failure occurs when the service 4WD light comes on, indicating a problem with the PTU."
+    },
+    {
+     "odi": [
+      11693490,
+      11705407
+     ],
+     "text": "Dealerships have diagnosed the issue and confirmed that the PTU is faulty, but are unable to replace or fix it due to non-coverage under existing recalls."
+    }
+   ]
+  },
+  "jeep cherokee|70": {
+   "dropped": [
+    "not close to its source",
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11266047,
+      11311127,
+      11194110
+     ],
+     "text": "The service shifter message appears with all lights on the shifter illuminated, usually after restarting the car or turning it off and back on."
+    }
+   ]
+  },
+  "jeep grand cherokee|117": {
+   "dropped": [
+    "number not in source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11279801
+     ],
+     "text": "The active headrest deploys unexpectedly while the car is parked."
+    },
+    {
+     "odi": [
+      11140134,
+      11350792,
+      11207464
+     ],
+     "text": "The headrest deploys when there is no accident or impact, such as during routine stops or while driving on highways."
+    }
+   ]
+  },
+  "jeep grand cherokee|43": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11475633,
+      11489228,
+      11497069
+     ],
+     "text": "The touchscreen display malfunctions, causing ghost inputs and changes in systems such as radio, navigation, climate control, and seat controls."
+    },
+    {
+     "odi": [
+      11475633,
+      11489228,
+      11497069
+     ],
+     "text": "The issue occurs while driving or using the infotainment system, including during backup camera usage, navigation, and climate control."
+    }
+   ]
+  },
+  "jeep grand cherokee|70": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11310705,
+      11220959
+     ],
+     "text": "The service shifter light comes on while the vehicle is in motion on the highway."
+    },
+    {
+     "odi": [
+      11220959
+     ],
+     "text": "The 'service shifter' warning appears on dash and all lights on shifter are lit up at one time when driving on city or highway."
+    },
+    {
+     "odi": [
+      11414128
+     ],
+     "text": "Major world serviced and replaced the shifter but to no avail, it continues to state service shifter."
+    }
+   ]
+  },
+  "kia optima|114": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11520995,
+      11426493,
+      11433289
+     ],
+     "text": "The engine fails or seizes up with no warning."
+    },
+    {
+     "odi": [
+      11426493,
+      11433289
+     ],
+     "text": "The dealer diagnoses a complete engine failure and informs the owner after towing the vehicle for inspection."
+    }
+   ]
+  },
+  "kia optima|15": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11683294,
+      11052937,
+      11141807
+     ],
+     "text": "The vehicle catches fire while parked or driving"
+    },
+    {
+     "odi": [
+      11616865,
+      11101703
+     ],
+     "text": "Smoke appears under the hood before fire starts"
+    }
+   ]
+  },
+  "kia optima|30": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11579817,
+      11422806
+     ],
+     "text": "The engine is consuming extreme amounts of oil."
+    },
+    {
+     "odi": [
+      11579817
+     ],
+     "text": "The car stalls and RPM fluctuates when oil consumption becomes an issue."
+    }
+   ]
+  },
+  "kia optima|52": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11434494,
+      11522619,
+      11569275
+     ],
+     "text": "The paint is peeling off in various areas of the car."
+    },
+    {
+     "odi": [
+      11527517
+     ],
+     "text": "The dealership acknowledged the issue but stated the paint warranty only covers 3 years."
+    },
+    {
+     "odi": [
+      11560880
+     ],
+     "text": "The paint is bubbling and peeling in various areas of the car, exposing metal to corrosion."
+    }
+   ]
+  },
+  "kia optima|74": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11489498,
+      11487230,
+      11155486
+     ],
+     "text": "Engine knocking sound occurs at various speeds"
+    },
+    {
+     "odi": [
+      11600060
+     ],
+     "text": "Dealer repairs or replaces knock sensor and engine"
+    }
+   ]
+  },
+  "nissan altima|116": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11233582,
+      11466511,
+      11516743
+     ],
+     "text": "The rear lower control arm fractures or breaks due to corrosion or degradation."
+    },
+    {
+     "odi": [
+      11403457,
+      11279457
+     ],
+     "text": "The dealer diagnoses the issue and replaces the affected control arm(s) after towing the vehicle to their location."
+    }
+   ]
+  },
+  "nissan altima|38": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11404843
+     ],
+     "text": "The low beam headlights have dimmed progressively over time."
+    },
+    {
+     "odi": [
+      11376158
+     ],
+     "text": "The low beam headlights are too dim to operate safely at night, especially with wet roads."
+    },
+    {
+     "odi": [
+      11407825
+     ],
+     "text": "The low beam headlights become foggy and distorted/melts due to heat from halogen light bulbs."
+    }
+   ]
+  },
+  "nissan altima|47": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      10607038,
+      11482572,
+      10944571
+     ],
+     "text": "The airbag light comes on with a passenger in the seat."
+    },
+    {
+     "odi": [
+      11509130,
+      11606057,
+      10550043
+     ],
+     "text": "The dealer has attempted to fix the issue by resetting the light and recalibrating sensors, but it remains on."
+    },
+    {
+     "odi": [
+      11606057
+     ],
+     "text": "The airbag sensor plug was found to be disconnected under the front passenger seat in December of last year."
+    }
+   ]
+  },
+  "nissan altima|62": {
+   "dropped": [
+    "not close to its source",
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11112781,
+      10926022,
+      11770674
+     ],
+     "text": "The hood latch releases while driving, causing the hood to fly open."
+    }
+   ]
+  },
+  "nissan altima|69": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11231929
+     ],
+     "text": "The transmission fails, causing poor acceleration."
+    },
+    {
+     "odi": [
+      11133220,
+      11121822
+     ],
+     "text": "The transmission fails while driving at high speeds (60-70 mph) or in moderate traffic."
+    },
+    {
+     "odi": [
+      11120560
+     ],
+     "text": "The dealer updated software to address slipping CVT issues, but the problem persisted."
+    }
+   ]
+  },
+  "nissan rogue|104": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11502125
+     ],
+     "text": "The automatic brake system braked hard without warning while driving at 35-40 mph."
+    },
+    {
+     "odi": [
+      11103437,
+      11173666,
+      11102333
+     ],
+     "text": "The automatic emergency braking system engaged multiple times when there were no vehicles or obstacles in front of the car."
+    }
+   ]
+  },
+  "nissan rogue|47": {
+   "dropped": [
+    "number not in source"
+   ],
+   "points": [
+    {
+     "odi": [
+      10784983,
+      10821398
+     ],
+     "text": "The passenger airbag light remains lit even if an adult over 100 lbs is sitting in the seat."
+    },
+    {
+     "odi": [
+      10821398,
+      11098794
+     ],
+     "text": "The airbag off indicator will remain illuminated on some occasions when an adult passenger is seated in the passenger seat and the vehicle is started."
+    }
+   ]
+  },
+  "nissan rogue|69": {
+   "dropped": [
+    "not close to its source"
+   ],
+   "points": [
+    {
+     "odi": [
+      11678291,
+      11667075
+     ],
+     "text": "The CVT transmission fails unexpectedly or catastrophically at various mileage points (45,000 miles, 92,000 miles), causing issues such as hesitation, jerking, loss of power, and severe safety risks."
+    },
+    {
+     "odi": [
+      11404472
+     ],
+     "text": "When the issue occurs, it happens during idle, acceleration, or while driving on highways at various speeds (e.g., 70mph, 20mph), causing a range of symptoms including loss of speed, RPM increase, and vibration."
+    }
+   ]
+  },
+  "nissan sentra|69": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11190988
+     ],
+     "text": "The transmission fails or slips at various rpms and speeds."
+    },
+    {
+     "odi": [
+      11528413,
+      11190988
+     ],
+     "text": "When the transmission fails or slips, it can cause the vehicle to lose power, jerk when accelerating, or downshift unexpectedly."
+    },
+    {
+     "odi": [
+      11737793,
+      11530578
+     ],
+     "text": "The dealer claims that the transmission failure is outside of warranty and will not cover repairs."
+    }
+   ]
+  },
+  "subaru outback|36": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11419454
+     ],
+     "text": "The battery drains to zero overnight."
+    },
+    {
+     "odi": [
+      11413681
+     ],
+     "text": "The battery is drained by loading the car for a trip over the course of one day."
+    },
+    {
+     "odi": [
+      11402729
+     ],
+     "text": "The dealer told that the battery was fine, but needed to be charged."
+    }
+   ]
+  },
+  "subaru outback|56": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11419741,
+      11330786
+     ],
+     "text": "The windshield cracks appear without any apparent reason or provocation."
+    },
+    {
+     "odi": [
+      11297544,
+      11321984
+     ],
+     "text": "The crack appears while the car is stationary and parked in a garage or under a house."
+    },
+    {
+     "odi": [
+      11278868
+     ],
+     "text": "The dealer indicates that this is a common problem for this model and has occurred multiple times within six months of ownership."
+    }
+   ]
+  },
+  "toyota rav4|32": {
+   "dropped": [],
+   "points": [
+    {
+     "odi": [
+      11291649,
+      11282482,
+      11315557
+     ],
+     "text": "The fuel tank appears unable to be filled completely."
+    },
+    {
+     "odi": [
+      11315557,
+      11270661,
+      11286802
+     ],
+     "text": "When the fuel gauge shows empty, the owner can only get 9-10 gallons of fuel in the tank."
+    },
+    {
+     "odi": [
+      11291649
+     ],
+     "text": "The dealer stated that there were only 9.2 gallons in the tank during a service visit."
+    }
+   ]
+  }
+ }
+}
