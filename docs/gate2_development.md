@@ -1,6 +1,7 @@
 # Gate 2 development log (data up to 2018 only)
 
-**Status: not passed, final test not run.** The 2019-2025 test is still unused by this method.
+**This page covers the word-matching stage, which did not pass.** The later switch to meaning vectors reached 2.23x in
+development and then [failed the final test](final_result.md).
 
 | Method (development data) | Lift over chance | Verdict |
 |---|---|---|

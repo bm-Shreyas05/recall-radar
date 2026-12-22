@@ -1,0 +1,30 @@
+{
+ "window": "2019-01 to 2025-11",
+ "alerts": 315.75,
+ "hits": 5.75,
+ "precision": 0.018233352157434813,
+ "chance": 0.013163215223271619,
+ "lift": 1.4060132073454983,
+ "lift_by_seed": [
+  1.76,
+  1.24,
+  1.21,
+  1.41
+ ],
+ "ci95": [
+  0.56,
+  2.42
+ ],
+ "lift_same_line": 1.5001821204688806,
+ "ci95_same_line": [
+  0.73,
+  2.4
+ ],
+ "shuffled_mean": 1.3605335736735604,
+ "shuffled_95th": 2.1035156748988126,
+ "shuffled_p": 0.45327336331834084,
+ "first_recalls": 50,
+ "recalls_caught": 0.095,
+ "median_lead_days": 174.25,
+ "passed": false
+}
