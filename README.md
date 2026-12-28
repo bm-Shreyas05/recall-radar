@@ -26,7 +26,7 @@ An unusual count is a pattern in unverified complaints, not proof of a defect.
   the owner's choice **78%** of the time, against 26% for always guessing "engine".
 - **Summaries:** each sentence must cite real complaints, use only numbers found in them, and be close to them in meaning.
   25 of 180 sentences failed and were removed. This does not catch every mistake.
-- **Names:** Claude, an AI assistant, reviewed the small model's 120 group names, changed 43 and hid 20 groups that were mixed or not about
+- **Names:** Claude, an AI assistant, reviewed the small model's 120 group names, changed 50 and hid 20 groups that were mixed or not about
   a fault. Every change is in [`review.json`](explorer/review.json).
 - **Human check:** not done yet. `python -m explorer.accuracy page` makes a page for labelling 200 complaints, 40 of them deliberately mismatched.
 

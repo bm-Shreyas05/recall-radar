@@ -42,3 +42,11 @@ def test_unsupported_summary_sentences_are_dropped():
     assert check(p("Hoods opened at 70 mph.", [1]), texts, fake(True))[1] == "number not in source"
     assert check(p("Hoods opened.", [1, 9]), texts, fake(True))[1] == "source does not exist"
     assert check(p("Engines caught fire.", [1]), texts, fake(False))[1] == "not close to its source"
+
+
+def test_reviewed_names_are_unique_and_not_for_hidden_groups():
+    from explorer.build import REVIEW
+    names = [n.lower() for n in REVIEW["rename"].values()]
+    joined = {str(k) for g in REVIEW["join"] for k in g[1:]}
+    assert len(names) == len(set(names)) and all(len(n) <= 60 for n in names)
+    assert not set(REVIEW["rename"]) & (set(REVIEW["hide"]) | joined)
